@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | CourseFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <main class="container auth-layout">
+    <section class="auth-side">
+      <h1>Welcome Back</h1>
+      <p>Login to view available courses and manage your enrollments.</p>
+      <a href="./index.html" class="text-link">Back to home</a>
+    </section>
+
+    <section class="auth-card">
+      <h2>Student Login</h2>
+      <p class="muted">Use the email and password you registered with.</p>
+
+      <form id="loginForm" novalidate>
+        <label>Email
+          <input type="email" id="email" required />
+        </label>
+        <label>Password
+          <input type="password" id="password" required minlength="6" />
+        </label>
+        <button class="btn btn-solid full" type="submit">Login</button>
+      </form>
+
+      <p id="messageBox" class="message" role="alert"></p>
+      <p class="muted">New student? <a class="text-link" href="./register.html">Register here</a></p>
+    </section>
+  </main>
+
+  <script src="./js/api.js"></script>
+  <script src="./js/login.js"></script>
+</body>
+</html>
